@@ -6,7 +6,7 @@ QEMU 是 [MSYS2](https://www.msys2.org/)（CLANG64）編譯的。這裡只從它
 
 ## 下載
 
-檔案在[發行版](https://github.com/linzeyan/qemu-msys2/releases)。tag 的前半是使用它的專案：`linzeyan/vm/qemu-<版本>` 是給 `vm.exe` 用的，它會自己下載。`vm.exe` 是在 Windows 上建立 Ubuntu 虛擬機的工具。
+檔案在[發行版](https://github.com/linzeyan/qemu-msys2/releases)。tag 的前半是使用它的專案：`linzeyan/vm/qemu-<版本>` 是給 `vm.exe` 用的，它會自己下載。`vm.exe` 是在 Windows 上建立 Linux 虛擬機的工具。
 
 | 檔案 | 內容 |
 |---|---|
